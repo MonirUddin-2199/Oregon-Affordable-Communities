@@ -1,0 +1,185 @@
+
+
+
+/* HERO */
+.parks-hero {
+  height: 70vh;
+  background: url('../img/hero_2.png') center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.our-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+}
+
+/* INTRO */
+.parks-intro {
+  padding: 60px 0;
+  text-align: center;
+  font-size: 1.6rem;
+  color: var(--pine);
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: center;
+}
+
+.stat-box {
+  flex: 1;
+  /* background: rgba(255,255,255,0.05); */
+  background: var(--pine);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.stat-box h2 {
+  font-size: 3.5rem;
+  color: #f9b43a;
+}
+.stat-box p {
+font-size: 2rem;
+}
+/* CARDS */
+.details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+  padding: 60px 0;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.6);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+    display: block;
+    font-size: 2.4em;
+    /* margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px; */
+    font-weight: 600;
+    color: #183a28;
+    unicode-bidi: isolate;
+    padding-bottom: 1rem;
+}
+.card p {
+    font-size: 1.4rem;
+    color: var(--pine);
+ }
+
+/* TIMELINE */
+.timeline {
+  padding: 60px 0;
+}
+
+.timeline h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.timeline-item span {
+  width: 15px;
+  height: 15px;
+  background: #f9b43a;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg,#183a28,#1f5c3f);
+}
+
+.cta button {
+  padding: 12px 25px;
+  border: none;
+  background: #f9b43a;
+  color: #000;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+
+/* ************************************************ */
+/* Our park section */
+/* ************************************************ */
+.our-park-section
+{
+    margin-top: 0;
+    margin-bottom: 6.9rem;
+}
+
+.out-park{
+    /* background: red; */
+}
+
+
+.park-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(32px, 4vw, 54px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: var(--pine);
+  margin-bottom: 30px;
+  /* opacity: 0; */
+  transform: translateY(20px);
+  transition:
+    opacity 0.6s 0.08s,
+    transform 0.6s 0.08s;
+}
+.headline.v {
+  opacity: 1;
+  transform: none;
+}
+.headline em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--pine3);
+}
+
+
+.park-detail p 
+{
+    font-size: 2.4rem;
+    padding-bottom: 1rem;
+    line-height: 1.6;
+    color: #2c3e2f;
+    text-align: justify;
+}

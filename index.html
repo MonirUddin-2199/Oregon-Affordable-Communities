@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/media-query.css" />
+    <link rel="stylesheet" href="./css/animate.css" />
+
+
+
+</head>
+
+<body>
+    <header class="main--header">
+
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="logo" id="logoLink">
+                    <img class="logo__img" src="./img/afford_comm_logos1.svg" alt="">
+                </div>
+
+                <div class="nav-right" id="navRight">
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item"><a class="nav-link" data-nav="home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" data-nav="home">About</a></li>
+                        <li class="nav-item"><a class="nav-link" data-nav="features">Board</a></li>
+                        <li class="nav-item"><a class="nav-link" data-nav="contact">Strategic Plan</a></li>
+                        <li class="nav-item"><a class="nav-link" data-nav="contact">Our Parks</a></li>
+                    </ul>
+
+                    <!-- Mobile contact info - appears only inside mobile menu -->
+                    <!-- <div class="mobile-contact-info" id="mobileContactInfo">
+                        <span><svg class="icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path
+                                    d="M451,374c-15.88-16-54.34-39.35-73-48.76C353.7,313,351.7,312,332.6,326.19c-12.74,9.47-21.21,17.93-36.12,14.75s-47.31-21.11-75.68-49.39-47.34-61.62-50.53-76.48,5.41-23.23,14.79-36c13.22-18,12.22-21,.92-45.3-8.81-18.9-32.84-57-48.9-72.8C119.9,44,119.9,47,108.83,51.6A160.15,160.15,0,0,0,83,65.37C67,76,58.12,84.83,51.91,98.1s-9,44.38,23.07,102.64,54.57,88.05,101.14,134.49S258.5,406.64,310.85,436c64.76,36.27,89.6,29.2,102.91,23s22.18-15,32.83-31a159.09,159.09,0,0,0,13.8-25.8C465,391.17,468,391.17,451,374Z"
+                                    style="fill:currentColor;stroke:currentColor;stroke-miterlimit:10;stroke-width:32px" />
+                            </svg> +1 (800) 123-4567
+                        </span>
+                        <span>
+                            <svg class="icon__svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <rect x="48" y="96" width="416" height="320" rx="40" ry="40"
+                                    style="fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:32px" />
+                                <polyline points="112 160 256 272 400 160"
+                                    style="fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:32px" />
+                            </svg>
+                            hello@naviflex.com
+                        </span>
+                    </div> -->
+
+                    <div class="join--button--nav">
+                        <button class="cta-button" id="ctaNavBtn">Donate</button>
+                        <button class="cta-button" id="ctaNavBtn">Contact</button>
+                    </div>
+                </div>
+
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+
+        <section class="section--hero" id="Home">
+            <div class="overlay"></div>
+            <div class="hero container">
+                <div class="hero-text-box">
+                    <h1 class="hero--heading">
+                        Preserving Affordable Communities <span>for the People</span> Who Call Them Home
+                    </h1>
+                    <p class="hero-description">
+                        Oregon Affordable Communities preserves critical affordable housing in Oregon by purchasing
+                        mobile home parks, protecting them from displacement and ensuring they are well-maintained and
+                        affordable for current and future residents.
+                    </p>
+
+                    <div class="cta-btn-hero">
+                        <a href="#" class="btn-donate" id="donateBtn">
+                            Donate Today
+                            <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="#ffffff" stroke-width="2.2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-bg-shape spacer">
+
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none" style="transform: rotate(180deg);">
+                    <path d="M0,80 C360,0 1080,160 1440,60 L1440,0 L0,0 Z" fill="#f7f9f6"></path>
+                </svg>
+
+                <!-- <svg viewBox="0 0 1440 220" preserveAspectRatio="none">
+                        <path d="
+      M0,140 
+      C180,200 360,60 540,120 
+      C720,180 900,80 1080,120 
+      C1260,160 1380,100 1440,90 
+      L1440,220 
+      L0,220 
+      Z">
+                        </path>
+                    </svg> -->
+
+
+                <!-- <svg id="visual" viewBox="0 0 1900 300"  preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+                    <path
+                        d="M0 194L28.8 202.2C57.7 210.3 115.3 226.7 172.8 225.7C230.3 224.7 287.7 206.3 345.2 201.3C402.7 196.3 460.3 204.7 518 213.7C575.7 222.7 633.3 232.3 691 228.8C748.7 225.3 806.3 208.7 863.8 209.8C921.3 211 978.7 230 1036.2 235.5C1093.7 241 1151.3 233 1209 225.8C1266.7 218.7 1324.3 212.3 1382 215.8C1439.7 219.3 1497.3 232.7 1554.8 237.7C1612.3 242.7 1669.7 239.3 1727.2 230.3C1784.7 221.3 1842.3 206.7 1871.2 199.3L1900 192L1900 301L1871.2 301C1842.3 301 1784.7 301 1727.2 301C1669.7 301 1612.3 301 1554.8 301C1497.3 301 1439.7 301 1382 301C1324.3 301 1266.7 301 1209 301C1151.3 301 1093.7 301 1036.2 301C978.7 301 921.3 301 863.8 301C806.3 301 748.7 301 691 301C633.3 301 575.7 301 518 301C460.3 301 402.7 301 345.2 301C287.7 301 230.3 301 172.8 301C115.3 301 57.7 301 28.8 301L0 301Z"
+                        fill="#0066FF" stroke-linecap="round" stroke-linejoin="miter"></path>
+                </svg> -->
+
+
+
+            </div>
+        </section>
+
+    </header>
+
+    <main>
+
+        <!-- ABOUT -->
+        <section class="about-wrap">
+
+            <!-- LEFT -->
+            <div class="left-col">
+                <div class="tag" id="tg"><span class="tag-dot"></span>ABOUT US
+                </div>
+
+                <h2 class="headline" id="hl">
+                    Preserving Affordable Communities
+                    for the People<em> who Call them</em><br>
+                    <span class="line-gold">Home</span>
+                </h2>
+                <!-- 
+                <p class="intro-q" id="iq">
+                    Oregon — Affordable Communities is a non-profit organization dedicated to preserving affordable
+                    housing  through the acquisition, preservation, and improvement of small mobile home parks in rural
+                    Oregon. We take a three-pronged approach to our work: Acquire, Preserve, & Improve. We acquire parks
+                    to keep residents in place and preserve long-term housing affordability in the community. Once
+                    acquired, we invest in park improvements and community building, to improve the park and the quality
+                    of life for residents.
+                </p> -->
+
+                <p class="body-p" id="bp">
+                    Oregon Affordable Communities is a non-profit organization dedicated to preserving affordable
+                    housing through the acquisition, preservation, and improvement of small mobile home parks in rural
+                    Oregon. We take a three-pronged approach to our work: Acquire, Preserve, & Improve. We acquire parks
+                    to keep residents in place and preserve long-term housing affordability in the community. Once
+                    acquired, we invest in park improvements and community building, to improve the park and the quality
+                    of life for residents.
+                </p>
+
+                <!-- <div class="pillars" id="pils">
+                    <div class="pillar">
+                        <div class="pbar"></div>
+                        <div class="p-ico"><svg viewBox="0 0 24 24">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                <polyline points="9 22 9 12 15 12 15 22" />
+                            </svg></div>
+                        <div class="p-ttl">Affordable Development</div>
+                        <div class="p-dsc">High-quality rental and ownership homes priced for working Oregonians and
+                            families with limited incomes.</div>
+                    </div>
+                    <div class="pillar">
+                        <div class="pbar"></div>
+                        <div class="p-ico"><svg viewBox="0 0 24 24">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg></div>
+                        <div class="p-ttl">Resident Services</div>
+                        <div class="p-dsc">On-site coordinators connect residents to job training, childcare, healthcare
+                            and financial programs.</div>
+                    </div>
+                    <div class="pillar">
+                        <div class="pbar"></div>
+                        <div class="p-ico"><svg viewBox="0 0 24 24">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg></div>
+                        <div class="p-ttl">Long-Term Stewardship</div>
+                        <div class="p-dsc">We own every property we build — ensuring lasting affordability, maintenance,
+                            and community accountability.</div>
+                    </div>
+                    <div class="pillar">
+                        <div class="pbar"></div>
+                        <div class="p-ico"><svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" />
+                                <path
+                                    d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32" />
+                            </svg></div>
+                        <div class="p-ttl">Green Sustainability</div>
+                        <div class="p-dsc">All new developments meet green building standards — lower costs for
+                            residents, lighter impact for Oregon's land.</div>
+                    </div>
+                </div> -->
+
+                <div class="cta-r" id="cta">
+                    <a href="#" class="btn-main">
+                        Explore Communities
+                        <span class="btn-arr">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7" />
+                                <polyline points="7 7 17 7 17 17" />
+                            </svg>
+                        </span>
+                    </a>
+                    <a href="#" class="btn-ghost">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                        </svg>
+                        Annual Report 2026
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT IMAGE BOX -->
+            <div class="right-col" id="rc">
+                <div class="img-frame">
+
+                    <div class="photo-wrap">
+                        <img id="mainImg" src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=960&q=85"
+                            alt="Oregon community">
+                        <div class="location-chip">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            Willamette Valley, OR
+                        </div>
+                        <div class="photo-cap">
+                            <h3 id="capH">Willamette Valley Family Homes</h3>
+                            <p id="capP">72 affordable units serving families in the heart of Oregon's valley
+                                communities.</p>
+                        </div>
+                    </div>
+
+                    <!-- Floating badge - homes -->
+                    <div class="badge-homes">
+                        <span class="bh-num" data-target="2400" data-suffix="+">0</span>
+                        <div class="bh-lbl">Homes<br>Developed</div>
+                        <div class="bh-wave">
+                            <svg width="80" height="14" viewBox="0 0 80 14" fill="none">
+                                <path d="M0 7 Q10 0 20 7 Q30 14 40 7 Q50 0 60 7 Q70 14 80 7"
+                                    stroke="rgba(255,255,255,.65)" stroke-width="2" fill="none" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Floating badge - certified -->
+                    <div class="badge-cert">
+                        <div class="cert-ico">
+                            <svg viewBox="0 0 24 24">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                        </div>
+                        <div class="cert-txt">
+                            <strong>HUD Certified</strong>
+                            <span>Nonprofit Developer</span>
+                            <div class="stars"><s>★</s><s>★</s><s>★</s><s>★</s><s>★</s></div>
+                        </div>
+                    </div>
+
+                    <!-- Thumbnails -->
+                    <div class="thumb-strip">
+                        <div class="thumb active"
+                            data-src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=960&q=85"
+                            data-loc="Willamette Valley, OR" data-title="Willamette Valley Family Homes"
+                            data-desc="72 affordable units serving families in the heart of Oregon's valley communities.">
+                            <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=400&q=70" alt="">
+                            <div class="th-lbl">Willamette Valley</div>
+                        </div>
+                        <div class="thumb"
+                            data-src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=960&q=85"
+                            data-loc="Cascade Foothills, OR" data-title="Cascade View Senior Residences"
+                            data-desc="56 senior apartments with on-site services nestled near the Cascades.">
+                            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=400&q=70" alt="">
+                            <div class="th-lbl">Cascade View</div>
+                        </div>
+                        <div class="thumb"
+                            data-src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=960&q=85"
+                            data-loc="Oregon Coast" data-title="Coastal Farmworker Housing"
+                            data-desc="Energy-efficient homes for agricultural families along the Oregon Coast.">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=70" alt="">
+                            <div class="th-lbl">Oregon Coast</div>
+                        </div>
+                    </div>
+
+                    <div class="prog-bar">
+                        <div class="prog-fill" id="pf"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- <section class="about--section">
+            <div class="about">
+
+                <div class="container">
+                    <div class="section-title-top title--primary">
+                        <span>ABOUT US</span>
+                    </div>
+                </div>
+
+                <div class="container about-main grid grid--2-cols grid--center-v">
+
+
+                    <div class="step-text-box">
+                        <h3 class="heading-tertiary">you can depend on</h3>
+                        <p class="step-description" id="text">
+                            Guardian Group is your trusted partner in professional healthcare training or bystander
+                            emergency response. With a passion for saving lives and enhancing skills, our team offers a
+                            range of comprehensive training solutions customized for individuals, industries,
+                            businesses, or
+                            healthcare facilities. Our certified instructors provide hands-on CPR and AED training,
+                            immersive EMS/paramedic refresher courses, and intensive training scenarios that prepare you
+                            for
+                            real-world challenges. Join us in making a difference in healthcare through knowledge,
+                            skill,
+                            and confidence.
+                        </p>
+                        <a href="#" class="btn--no-outline" onclick="toggleText()">Who we are</a>
+                    </div>
+
+                    <div class="step-img-box">
+                        <img class="step-img" src="./img/hero_2.png" alt="">
+                    </div>
+                </div>
+
+            </div>
+        </section> -->
+
+        <!-- ********************************************** -->
+        <!-- Work section -->
+        <!-- ********************************************** -->
+        <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.<path d="M311.6 95C297.5 75.5 274.9 64 250.9 64C209.5 64 176 97.5 176 138.9L176 141.3C176 205.7 258 274.7 298.2 304.6C311.2 314.3 328.7 314.3 341.7 304.6C381.9 274.6 463.9 205.7 463.9 141.3L463.9 138.9C463.9 97.5 430.4 64 389 64C365 64 342.4 75.5 328.3 95L320 106.7L311.6 95zM141.3 405.5L98.7 448L64 448C46.3 448 32 462.3 32 480L32 544C32 561.7 46.3 576 64 576L384.5 576C413.5 576 441.8 566.7 465.2 549.5L591.8 456.2C609.6 443.1 613.4 418.1 600.3 400.3C587.2 382.5 562.2 378.7 544.4 391.8L424.6 480L312 480C298.7 480 288 469.3 288 456C288 442.7 298.7 432 312 432L384 432C401.7 432 416 417.7 416 400C416 382.3 401.7 368 384 368L231.8 368C197.9 368 165.3 381.5 141.3 405.5z"/></svg> -->
+
+        <!-- <section class="approach-section">
+            <div class="container">
+
+                <div class="section-header">
+                    <h2>Our approach</h2>
+                    <p class="tagline">Acquire. Preserve. Improve.</p>
+                </div>
+
+                
+                <div class="approach-grid">
+
+                    
+                    <div class="approach-card">
+                        <div class="icon-box">01</div>
+                        <h3>Acquiring At-Risk Parks</h3>
+                        <p>
+                            We identify small mobile home parks at risk of displacement due to aging ownership,
+                            infrastructure challenges, or redevelopment pressures. Through partnerships and outreach,
+                            we act early to protect residents.
+                        </p>
+                    </div>
+
+                    <div class="approach-card">
+                        <div class="icon-box">02</div>
+                        <h3>Preserving Affordable Housing</h3>
+                        <p>
+                            Manufactured home parks are essential sources of affordable housing. By preventing
+                            displacement, we protect community stability and ensure these homes remain accessible
+                            for future generations.
+                        </p>
+                    </div>
+
+                    <div class="approach-card">
+                        <div class="icon-box">03</div>
+                        <h3>Investing in Improvements</h3>
+                        <p>
+                            We invest in safety, infrastructure, and community spaces. Our resident-focused approach
+                            ensures improvements reflect real needs while strengthening connection and quality of life.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section> -->
+
+        <!-- *********** Our work section *************** -->
+
+        <!-- OUR WORK SECTION (dynamic tabs: Acquire / Preserve / Improve) -->
+        <section class="work-section">
+            <div class="container">
+
+                <div class="title-box">
+                    <h2 class="section--title v" id="hl">Our Work</h2>
+                    <p class="section--sub">Acquire. Preserve. Improve. — In-depth commitment to each pillar</p>
+                </div>
+
+                <div class="work-tabs">
+                    <button class="tab-btn active" data-tab="acquire">Acquire</button>
+                    <button class="tab-btn" data-tab="preserve">Preserve</button>
+                    <button class="tab-btn" data-tab="improve">Improve</button>
+                </div>
+
+                <!-- Tab: Acquire -->
+                <div id="tab-acquire" class="tab-content active-tab">
+                    <div class="work-grid">
+                        <div class="work-detail">
+                            <h3>Acquiring At-Risk Parks</h3>
+                            <p>We work to identify small mobile home parks that are at risk of being sold and repurposed
+                                in
+                                a way that would displace residents and reduce affordability. Many mobile home parks are
+                                at
+                                risk due to aging owners, aging infrastructure, debt or a variety of other factors. We
+                                identify at-risk parks through public notices, community partners, and outreach to
+                                mobile
+                                home park owners.</p>
+                        </div>
+                        <div class="work-visual">
+                            <img src="./img/hero_2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: Preserve -->
+                <div id="tab-preserve" class="tab-content">
+                    <div class="work-grid">
+                        <div class="work-detail">
+                            <h3>Preserving Affordable Housing</h3>
+                            <p>Manufactured home parks often represent a critical pocket of affordable housing within
+                                communities that are otherwise struggling to maintain or create affordable options.
+                                Preserving these communities is essential, not only for the residents who live there,
+                                but
+                                for the long-term health and stability of the broader community. By maintaining
+                                affordability and preventing displacement, we help ensure that these housing options
+                                remain
+                                available for future generations.</p>
+                        </div>
+                        <div class="work-visual"
+                            style="background-image: url('https://media.istockphoto.com/id/1324211848/photo/senior-woman-in-front-of-her-mobile-home.jpg?s=612x612&w=0&k=20&c=pmCEndhMbuMczPyHq2gJq5r7Z-GVfAjN4Y5fSh9LRvg=');">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: Improve -->
+                <div id="tab-improve" class="tab-content">
+                    <div class="work-grid">
+                        <div class="work-detail">
+                            <h3>Investing in Park Improvements</h3>
+                            <p>We believe manufactured home communities should not only be an affordable place to live,
+                                but
+                                a great place to live. Our investments focus on improving safety, infrastructure, and
+                                overall quality of life for residents. We prioritize projects that address critical
+                                needs
+                                while also enhancing the day-to-day experience of living in the community. Park
+                                improvements
+                                are not just about infrastructure; they are also about building a sense of community. We
+                                support efforts that foster connection, shared spaces, and a stronger sense of belonging
+                                among residents. We use a community-engaged approach to guide project prioritization and
+                                decision-making, working closely with residents and community partners to ensure
+                                improvements reflect local needs and priorities.</p>
+                        </div>
+                        <div class="work-visual"
+                            style="background-image: url('https://media.istockphoto.com/id/1159148110/photo/new-community-playground.jpg?s=612x612&w=0&k=20&c=ZEDj3faPMnaR9rRY9e3LsJLCN-hM5iI4vHh7KqN0gns=');">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact--form">
+            <div class="container">
+                <div class="form--container">
+
+                    <div class="cantact--logo">
+                        <img src="./img/afford_comm_logos1.svg" alt="Guardian Group Logo">
+
+                    </div>
+
+                    <h1 class="contact--title">Connections Made Simple – Contact The Guardian Group.</h1>
+
+                    <form>
+                        <div class="main--contact--form">
+
+
+                            <div class="form--group">
+                                <label for="fname">First Name</label>
+                                <input type="text" id="fname" name="first_name" required data-error="a">
+                            </div>
+                            <div class="form--group">
+                                <label for="lname">Last Name</label>
+                                <input type="text" id="lname" name="last_name" required data-error="a">
+                            </div>
+
+                            <div class="form--group span--all">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required data-error="a">
+                            </div>
+                            <div class="form--group span--all">
+                                <label for="phone">Contact</label>
+                                <input type="text" id="phone" name="phone" required data-error="a">
+                            </div>
+                            <div class="form--group span--all">
+                                <label for="description">Description</label>
+                                <textarea name="description" id="description" required></textarea>
+                            </div>
+                            <div class="form--group span--all">
+                                <button class="btn" type="submit ">Request Contact</button>
+                            </div>
+                        </div>
+
+                    </form>
+
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="cta-section" id="dynamicCTASection">
+            <div class="cta-content container">
+                <h3>
+                    <!-- star SVG -->
+                    <svg class="inline-svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                            fill="#FFDF85" stroke="#FFB347" stroke-width="1.2" />
+                    </svg>
+                    Support thriving communities across Oregon
+                    <svg class="inline-svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                            fill="#FFDF85" stroke="#FFB347" stroke-width="1.2" />
+                    </svg>
+                </h3>
+
+                <p>
+                    <!-- tree / nature svg -->
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L14.5 8H20L15.5 12L17.5 18L12 14.5L6.5 18L8.5 12L4 8H9.5L12 2Z" fill="#B5E48C"
+                            stroke="#6A994E" stroke-width="1.2" />
+                        <rect x="11" y="18" width="2" height="4" fill="#9C6644" />
+                    </svg>
+                    Your donation helps preserve affordable mobile home parks and prevents
+                    displacement for families who call them home. Together, we root communities in dignity.
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 12L5 10L7 12L9 10L11 12L13 10L15 12L17 10L19 12L21 10" stroke="#FFD966"
+                            stroke-width="1.6" stroke-linecap="round" fill="none" />
+                        <path d="M12 5L14 9H18L15 12L16.5 16L12 13.5L7.5 16L9 12L6 9H10L12 5Z" fill="#FFD966"
+                            fill-opacity="0.6" stroke="#F4A261" stroke-width="0.8" />
+                    </svg>
+                </p>
+
+                <a href="#" class="btn-donate" id="donateBtn">
+                    Donate Today
+                    <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="#ffffff" stroke-width="2.2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+
+                <!-- donor stats with svg icons -->
+                <div class="donor-energy" id="donorStats">
+                    <div class="stat-item">
+                        <svg class="stat-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 12C14.21 12 16 10.21 16 8C16 5.79 14.21 4 12 4C9.79 4 8 5.79 8 8C8 10.21 9.79 12 12 12ZM12 14C9.33 14 4 15.34 4 18V20H20V18C20 15.34 14.67 14 12 14Z"
+                                fill="#24563c" fill-opacity="0.9" />
+                            <circle cx="12" cy="8" r="3.5" fill="#24563c" stroke="#6aab82" stroke-width="0.8" />
+                        </svg>
+                        <span id="donorCount">2,847</span> neighbors already contributed
+                    </div>
+                    <div class="stat-item">
+                        <svg class="stat-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 9L12 3L21 9L12 15L3 9Z" stroke="#24563c" stroke-width="1.6" fill="#C9E4A7"
+                                fill-opacity="0.7" />
+                            <path d="M5 10.5V17L12 21L19 17V10.5" stroke="#24563c" stroke-width="1.5" fill="none" />
+                            <rect x="9" y="12" width="6" height="5" fill="#D4A373" fill-opacity="0.8" rx="1" />
+                        </svg>
+                        <span id="homesImpact">124</span> homes protected
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-curve">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,80 C360,0 1080,160 1440,60 L1440,0 L0,0 Z" fill="#f7f9f6">
+                </path>
+            </svg>
+        </div>
+
+        <div class="container grid grid--footer">
+            <div class="logo-col">
+                <a href="#Home" class="footer--logo">
+                    <img class="main--footer--logo" src="./img/logo_1.jpeg" alt="">
+                </a>
+
+                <ul class="social-links">
+                    <li>
+                        <a class="footer-link" href="#">
+                            <ion-icon class="social-icon" name="logo-instagram"></ion-icon>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon social-icon" viewBox="0 0 512 512">
+                                <path
+                                    d="M349.33 69.33a93.62 93.62 0 0193.34 93.34v186.66a93.62 93.62 0 01-93.34 93.34H162.67a93.62 93.62 0 01-93.34-93.34V162.67a93.62 93.62 0 0193.34-93.34h186.66m0-37.33H162.67C90.8 32 32 90.8 32 162.67v186.66C32 421.2 90.8 480 162.67 480h186.66C421.2 480 480 421.2 480 349.33V162.67C480 90.8 421.2 32 349.33 32z" />
+                                <path
+                                    d="M377.33 162.67a28 28 0 1128-28 27.94 27.94 0 01-28 28zM256 181.33A74.67 74.67 0 11181.33 256 74.75 74.75 0 01256 181.33m0-37.33a112 112 0 10112 112 112 112 0 00-112-112z" />
+                            </svg>
+
+
+                        </a>
+                    </li>
+                    <li>
+                        <a class="footer-link" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon social-icon " viewBox="0 0 512 512">
+                                <path
+                                    d="M480 257.35c0-123.7-100.3-224-224-224s-224 100.3-224 224c0 111.8 81.9 204.47 189 221.29V322.12h-56.89v-64.77H221V208c0-56.13 33.45-87.16 84.61-87.16 24.51 0 50.15 4.38 50.15 4.38v55.13H327.5c-27.81 0-36.51 17.26-36.51 35v42h62.12l-9.92 64.77H291v156.54c107.1-16.81 189-109.48 189-221.31z"
+                                    fill-rule="evenodd" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="footer-link" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon social-icon" viewBox="0 0 512 512">
+                                <path
+                                    d="M313.8 303.9L469 32H365L209.4 303.8a1.35 1.35 0 000 1.7l98.9 173.8c.4.7.8.7 1.6.7H413l-99.3-174.7a1.74 1.74 0 01.1-1.4zM221.9 216.2L163 113a2 2 0 00-2-1H65l58.9 104.4a1.13 1.13 0 01.1.8L43 352h96.8a1.54 1.54 0 001.6-.9l80.5-133.7a2.44 2.44 0 000-1.2z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="footer-link" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon social-icon" viewBox="0 0 512 512">
+                                <path
+                                    d="M444.17 32H70.28C49.85 32 32 46.7 32 66.89v374.72C32 461.91 49.85 480 70.28 480h373.78c20.54 0 35.94-18.21 35.94-38.39V66.89C480.12 46.7 464.6 32 444.17 32zm-273.3 373.43h-64.18V205.88h64.18zM141 175.54h-.46c-20.54 0-33.84-15.29-33.84-34.43 0-19.49 13.65-34.42 34.65-34.42s33.85 14.82 34.31 34.42c-.01 19.14-13.31 34.43-34.66 34.43zm264.43 229.89h-64.18V296.32c0-26.14-9.34-44-32.56-44-17.74 0-28.24 12-32.91 23.69-1.75 4.2-2.22 9.92-2.22 15.76v113.66h-64.18V205.88h64.18v27.77c9.34-13.3 23.93-32.44 57.88-32.44 42.13 0 74 27.77 74 87.64z" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+
+                <p class="copyright">
+                    Copyright &copy; <span class="year">2026</span> by Monir, Inc. All rights reserved.
+                </p>
+            </div>
+            <div class="address-col">
+                <p class="footer-heading">Contact Us</p>
+                <address class="contacts">
+                    <p class="address">Joy Tower, Bankcolony, 2nd floor, Dhaka</p>
+                    <p>
+                        <a class="footer-link" href="tel:415-210-3662">415-210-3662</a>
+                        <a class="footer-link" href="mailto:hello@gmail.com">hello@ownfood.com</a>
+                    </p>
+                </address>
+            </div>
+
+            <div class="nav-col">
+                <p class="footer-heading">Create Account</p>
+                <ul class="footer-nav">
+                    <li><a class="footer-link" href="#">Sign in</a></li>
+                    <li><a class="footer-link" href="#">iOS app</a></li>
+                    <li><a class="footer-link" href="#">Android app</a></li>
+                </ul>
+            </div>
+            <div class="nav-col">
+                <p class="footer-heading">Company</p>
+                <ul class="footer-nav">
+                    <li><a class="footer-link" href="#">Oregon Affordable Communities</a></li>
+                    <li><a class="footer-link" href="#">For Nonprofit</a></li>
+                    <li><a class="footer-link" href="#">Partners</a></li>
+                    <li><a class="footer-link" href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="nav-col">
+                <p class="footer-heading">Resources</p>
+                <ul class="footer-nav">
+                    <li><a class="footer-link" href="#">Recipe directory</a></li>
+                    <li><a class="footer-link" href="#">Help Center</a></li>
+                    <li><a class="footer-link" href="#">Privacy & terms</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+
+    <script>
+        // NAV shadow on scroll
+        window.addEventListener('scroll', () =>
+            document.getElementById('nav').classList.toggle('scrolled', scrollY > 20))
+
+        // Reveal observer
+        const io = new IntersectionObserver(e => {
+            e.forEach(x => { if (x.isIntersecting) { x.target.classList.add('v'); io.unobserve(x.target) } })
+        }, { threshold: .12 })
+            ;['tg', 'hl', 'iq', 'bp', 'pils', 'cta', 'rc'].forEach(id => {
+                const el = document.getElementById(id); if (el) io.observe(el)
+            })
+
+        // Count-up
+        function easeOut(t) { return 1 - Math.pow(1 - t, 3) }
+        function runCount(el) {
+            const target = +el.dataset.target, dur = 1800, s = performance.now()
+            const step = now => {
+                const p = Math.min((now - s) / dur, 1)
+                el.textContent = Math.round(easeOut(p) * target).toLocaleString()
+                if (p < 1) requestAnimationFrame(step)
+            }
+            requestAnimationFrame(step)
+        }
+        const cio = new IntersectionObserver(e => {
+            e.forEach(x => { if (x.isIntersecting) { runCount(x.target); cio.unobserve(x.target) } })
+        }, { threshold: .4 })
+        document.querySelectorAll('.cnt,.bh-num').forEach(el => cio.observe(el))
+
+        // Thumbnail switcher
+        const thumbs = document.querySelectorAll('.thumb')
+        const mainImg = document.getElementById('mainImg')
+        const capH = document.getElementById('capH')
+        const capP = document.getElementById('capP')
+        const pf = document.getElementById('pf')
+        const locChip = document.querySelector('.location-chip')
+        let cur = 0, timer
+
+        function pick(i) {
+            thumbs.forEach(t => t.classList.remove('active'))
+            thumbs[i].classList.add('active')
+            const d = thumbs[i].dataset
+            mainImg.style.opacity = '0'
+            setTimeout(() => {
+                mainImg.src = d.src
+                capH.textContent = d.title
+                capP.textContent = d.desc
+                // update location chip text (keep icon)
+                locChip.childNodes[1].textContent = ' ' + d.loc
+                mainImg.style.opacity = '1'
+            }, 340)
+            const w = 100 / thumbs.length
+            pf.style.width = w + '%'
+            pf.style.left = (w * i) + '%'
+            cur = i
+        }
+
+        mainImg.style.transition = 'opacity .34s ease'
+        thumbs.forEach((th, i) => th.addEventListener('click', () => { clearInterval(timer); pick(i); startTimer() }))
+
+        function startTimer() { timer = setInterval(() => pick((cur + 1) % thumbs.length), 5000) }
+        pick(0); startTimer()
+    </script>
+
+    <!-- Very minimal vanilla JS for tab switching (no external dependencies, clean) -->
+    <script>
+            (function () {
+                // Get all tab buttons and content panels
+                const tabBtns = document.querySelectorAll('.tab-btn');
+                const tabContents = {
+                    acquire: document.getElementById('tab-acquire'),
+                    preserve: document.getElementById('tab-preserve'),
+                    improve: document.getElementById('tab-improve')
+                };
+
+                function switchTab(tabId) {
+                    // Deactivate all content panels
+                    Object.values(tabContents).forEach(content => {
+                        if (content) content.classList.remove('active-tab');
+                    });
+                    // Activate selected panel
+                    if (tabContents[tabId]) {
+                        tabContents[tabId].classList.add('active-tab');
+                    }
+                    // Update button active styles
+                    tabBtns.forEach(btn => {
+                        btn.classList.remove('active');
+                        if (btn.getAttribute('data-tab') === tabId) {
+                            btn.classList.add('active');
+                        }
+                    });
+                }
+
+                // Attach click event to each tab button
+                tabBtns.forEach(btn => {
+                    btn.addEventListener('click', function (e) {
+                        const tabId = this.getAttribute('data-tab');
+                        if (tabId && tabContents[tabId]) {
+                            switchTab(tabId);
+                        }
+                    });
+                });
+            })();
+    </script>
+
+
+
+    <!-- button cta donate -->
+</body>
+
+</html>

@@ -1,0 +1,281 @@
+
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(0);
+  animation: ripple-effect 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes ripple-effect {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* ************************************************************* */
+/* main cta section - gorgeous, static premium design */
+.cta-section {
+  position: relative;
+  background: var(--section-secondery-bg);
+  /* background-image: url(../img/cta.jpg); */
+  /* background: radial-gradient(circle at 10% 20%, #1a3a2f, #0b2b1f); */
+  overflow: hidden;
+  /* box-shadow: 0 35px 60px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.2) inset, 0 0 0 2px rgba(210, 180, 100, 0.4) inset;
+            transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1), box-shadow 0.3s ease; */
+}
+
+.cta-content {
+  position: relative;
+  z-index: 12;
+  padding: 4.5rem 3rem 5rem 3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4rem;
+}
+
+/* headline with animated text gradient (text only) */
+.cta-content h3 {
+  font-size: 3.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #fffde7, #faf3c0, #ffefb5, #e9f5db);
+  background-size: 300% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  /* color: transparent; */
+  color: var(--pine);
+  animation: textShine 6s linear infinite;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 0.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+@keyframes textShine {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* support tagline - modern glass look with svg inline */
+.cta-content p {
+  font-size: 1.45rem;
+  line-height: 1.5;
+  max-width: 720px;
+  /* color: rgba(248, 255, 240, 0.94); */
+  color: #2c3e2f;
+  font-weight: 450;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  /* background: rgba(10, 35, 25, 0.35); */
+  padding: 0.7rem 1.8rem;
+  border-radius: 80px;
+  margin: 0 auto;
+  backdrop-filter: blur(4px);
+  /* display: inline-flex; */
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* DONATE BUTTON: gorgeous, eye-catching, interactive */
+.btn-donate {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  /* background: linear-gradient(105deg, #F9B43A, #FB8B2C, #FFC857); */
+  /* background: linear-gradient(105deg, #F9B43A, #FB8B2C, #FFC857); */
+  background: linear-gradient(105deg, #183a28, #1f4d35, #2e6b4a);
+  background-size: 200% auto;
+  border: none;
+  padding: 1.6rem 4.6rem;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  /* color: #261c0a; */
+  color: #fff;
+  border-radius: 60px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.35s cubic-bezier(0.2, 1.2, 0.4, 1);
+  box-shadow:
+    0 15px 25px -8px rgba(0, 0, 0, 0.4),
+    0 0 0 2px rgba(171, 255, 150, 0.6) inset,
+    0 0 0 4px rgba(0, 0, 0, 0.1) inset;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-donate .arrow-svg {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.btn-donate:hover .arrow-svg {
+  transform: translateX(9px) scale(1.1);
+}
+
+.btn-donate::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -70%;
+  width: 60%;
+  height: 200%;
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 245, 0.3) 0%,
+    rgba(255, 255, 210, 0.7) 50%,
+    rgba(255, 255, 245, 0) 90%
+  );
+  transform: skewX(-20deg);
+  transition: left 0.65s ease;
+  pointer-events: none;
+}
+
+.btn-donate:hover::after {
+  left: 130%;
+}
+
+.btn-donate:hover {
+  transform: translateY(-6px) scale(1.02);
+  background-position: 100% 0;
+  box-shadow:
+    0 28px 35px -12px rgba(0, 0, 0, 0.45),
+    0 0 0 3px rgba(222, 255, 170, 0.8) inset;
+  gap: 1.1rem;
+}
+
+/* donor stats panel - elegant, glassmorphic with SVG */
+.donor-energy {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  /* background: rgba(201, 255, 170, 0.3); */
+  /* background: var(--sage); */
+  backdrop-filter: blur(10px);
+  padding: 0.7rem 1.8rem;
+  border-radius: 100px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--pine);
+  /* border: 1px solid rgba(215, 255, 120, 0.5); */
+}
+
+.stat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-svg {
+  width: 22px;
+  height: 22px;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.2));
+}
+
+.donor-energy span {
+  font-weight: 700;
+  font-size: 1.4rem;
+  /* background: linear-gradient(145deg, #FFE6B0, #FFCC88); */
+  background: linear-gradient(145deg, #435c2f, #338528);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+  margin-left: 4px;
+}
+
+/* impact badge with SVG */
+.impact-badge {
+  font-size: 0.9rem;
+  background: #2c4b38b3;
+  padding: 0.4rem 1.2rem;
+  border-radius: 50px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  backdrop-filter: blur(4px);
+}
+
+.heart-svg-small {
+  width: 18px;
+  height: 18px;
+}
+
+/* responsive adjustments */
+@media (max-width: 780px) {
+  .cta-content h3 {
+    font-size: 2.4rem;
+    gap: 8px;
+  }
+  .cta-content p {
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    gap: 8px;
+  }
+  .btn-donate {
+    font-size: 1.3rem;
+    padding: 0.8rem 2rem;
+  }
+  .arrow-svg {
+    width: 22px;
+    height: 22px;
+  }
+  .cta-content {
+    padding: 3rem 1.5rem 4rem;
+  }
+  .donor-energy {
+    font-size: 0.75rem;
+    gap: 1rem;
+  }
+  .donor-energy span {
+    font-size: 1rem;
+  }
+  .stat-svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-content h3 {
+    font-size: 2rem;
+  }
+  .btn-donate {
+    font-size: 1.2rem;
+  }
+}
+
+/* micro ripple effect for button clicks */
+.btn-donate {
+  position: relative;
+  overflow: hidden;
+}

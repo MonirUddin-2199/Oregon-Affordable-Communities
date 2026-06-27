@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Oregon Affordable Communities | Preserving Home, Strengthening Community</title>
+    <!-- Google Fonts for clean, calm typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FEFCF5;   /* soft natural off-white */
+            color: #2C3E2F;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* earth tones & greens */
+        :root {
+            --green-deep: #2F5D3A;
+            --green-soft: #4A7C5C;
+            --green-moss: #6A8E6A;
+            --beige-light: #F5F1E6;
+            --stone: #DCD5C6;
+            --charcoal: #2E3824;
+            --white: #FFFFFF;
+        }
+
+        /* container utility */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* navigation */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 1.25rem 0;
+            border-bottom: 1px solid rgba(106, 142, 106, 0.2);
+        }
+
+        .logo h1 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--green-deep);
+            letter-spacing: -0.3px;
+        }
+        .logo span {
+            font-weight: 400;
+            color: var(--green-soft);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: var(--charcoal);
+            transition: color 0.2s ease;
+        }
+        .nav-links a:hover {
+            color: var(--green-deep);
+        }
+        .donate-btn {
+            background-color: var(--green-deep);
+            color: white !important;
+            padding: 0.6rem 1.4rem;
+            border-radius: 40px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+        .donate-btn:hover {
+            background-color: #1D4228;
+        }
+
+        /* hero */
+        .hero {
+            position: relative;
+            background-image: url('https://media.istockphoto.com/id/1442505837/photo/aerial-view-of-mobile-home-park-in-oregon-forest.jpg?s=612x612&w=0&k=20&c=uIC1nMxJdCvO-a60AhigQyN1WNMwOKKFYY-Yt7DUOuc=');
+            background-size: cover;
+            background-position: center 40%;
+            border-radius: 0 0 40px 40px;
+            margin-top: 1rem;
+            padding: 5rem 2rem;
+            position: relative;
+            isolation: isolate;
+        }
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(100deg, rgba(30,40,25,0.7) 0%, rgba(47,93,58,0.6) 100%);
+            border-radius: 0 0 40px 40px;
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+            color: white;
+        }
+        .hero h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            font-weight: 400;
+            background: rgba(0,0,0,0.4);
+            display: inline-block;
+            padding: 0.75rem 1.2rem;
+            border-radius: 28px;
+            backdrop-filter: blur(2px);
+        }
+
+        /* mission statement card */
+        .mission-card {
+            background: var(--white);
+            border-radius: 28px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+            padding: 2rem 2rem;
+            margin-top: -2rem;
+            margin-bottom: 3rem;
+            position: relative;
+            z-index: 3;
+            border: 1px solid var(--stone);
+        }
+        .mission-text {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #2C3E2F;
+            line-height: 1.45;
+            border-left: 5px solid var(--green-deep);
+            padding-left: 1.5rem;
+        }
+
+        /* section titles */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--green-deep);
+            letter-spacing: -0.3px;
+        }
+        .section-sub {
+            color: #5C6E4A;
+            margin-bottom: 2.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* 3 columns approach */
+        .approach-grid {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 2rem 0 3rem 0;
+        }
+        .approach-card {
+            background: var(--white);
+            flex: 1;
+            min-width: 220px;
+            padding: 2rem 1.5rem;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            border: 1px solid #E8E2D4;
+            transition: all 0.2s ease;
+        }
+        .approach-card i {
+            font-size: 2.5rem;
+            color: var(--green-soft);
+            margin-bottom: 1rem;
+        }
+        .approach-card h3 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        /* OUR WORK dynamic advanced section */
+        .work-section {
+            background: var(--beige-light);
+            border-radius: 48px;
+            padding: 3rem 2rem;
+            margin: 3rem 0;
+        }
+        .work-tabs {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+            border-bottom: 2px solid var(--stone);
+            padding-bottom: 0.75rem;
+        }
+        .tab-btn {
+            background: transparent;
+            border: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            padding: 0.6rem 1.6rem;
+            cursor: pointer;
+            border-radius: 40px;
+            color: #4A5C44;
+            transition: all 0.2s;
+            font-family: 'Inter', sans-serif;
+        }
+        .tab-btn.active {
+            background: var(--green-deep);
+            color: white;
+            box-shadow: 0 4px 10px rgba(47,93,58,0.2);
+        }
+        .tab-content {
+            display: none;
+            animation: fadeInUp 0.4s ease;
+        }
+        .tab-content.active-tab {
+            display: block;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(12px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+        .work-grid {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .work-detail {
+            flex: 1.2;
+        }
+        .work-detail h3 {
+            font-size: 1.8rem;
+            color: var(--green-deep);
+            margin-bottom: 1rem;
+        }
+        .work-detail p {
+            margin-bottom: 1rem;
+            line-height: 1.5;
+            color: #2C3E2F;
+        }
+        .work-visual {
+            flex: 0.9;
+            background: #e9e1d3;
+            border-radius: 32px;
+            overflow: hidden;
+            min-height: 200px;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+        }
+        /* cta */
+        .cta-section {
+            background: var(--green-deep);
+            color: white;
+            text-align: center;
+            padding: 3.5rem 2rem;
+            border-radius: 48px;
+            margin: 3rem 0;
+        }
+        .cta-section h3 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 0.6rem;
+        }
+        .btn-donate {
+            background: white;
+            color: var(--green-deep);
+            padding: 0.9rem 2.2rem;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: inline-block;
+            text-decoration: none;
+            margin-top: 1.2rem;
+            transition: transform 0.1s ease;
+        }
+        .btn-donate:hover {
+            background: #F0EFE4;
+            transform: scale(1.02);
+        }
+        /* our parks inside page styling (template) */
+        .parks-hero {
+            background: linear-gradient(105deg, #DCE8D2 0%, #E9F0E4 100%);
+            border-radius: 40px;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin: 2rem 0;
+        }
+        .park-card {
+            background: white;
+            border-radius: 32px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+            border: 1px solid #ddd6c8;
+        }
+        .park-title {
+            font-size: 1.7rem;
+            font-weight: 600;
+            color: var(--green-deep);
+        }
+        .inline-img-placeholder {
+            background: #DBD0BD;
+            border-radius: 24px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #4A5C44;
+            font-style: italic;
+            background-image: url('https://media.istockphoto.com/id/1281447625/photo/modern-mobile-home-park-with-trees.jpg?s=612x612&w=0&k=20&c=_b0HhnUZxIOev8n22iVssn2cpWHg-NAB9eGJJclhKaM=');
+            background-size: cover;
+            background-position: center;
+            margin-bottom: 1rem;
+        }
+        footer {
+            border-top: 1px solid var(--stone);
+            margin-top: 4rem;
+            padding: 2rem 0;
+            text-align: center;
+            color: #5F6C55;
+            font-size: 0.9rem;
+        }
+        /* about text imported style */
+        .about-text {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 32px;
+            margin: 2rem 0;
+        }
+        @media (max-width: 780px) {
+            .navbar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            .approach-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>Oregon <span>Affordable Communities</span></h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-home" data-page="home">Home</a></li>
+            <li><a href="#" class="nav-about" data-page="about">About</a></li>
+            <li><a href="#">Board</a></li>
+            <li><a href="#">Strategic Plan</a></li>
+            <li><a href="#" class="nav-parks" data-page="parks">Our Parks</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#" class="donate-btn">Donate</a></li>
+        </ul>
+    </nav>
+
+    <!-- Dynamic Page Container -->
+    <main id="main-content">
+        <!-- Homepage content will be injected via JS, but we write static fallback + JS dynamic control -->
+    </main>
+</div>
+
+<footer>
+    <div class="container">
+        <p>© 2025 Oregon Affordable Communities — preserving home, strengthening community.</p>
+    </div>
+</footer>
+
+<script>
+    // ---------- TEXT CONTENT BASED ON DESCRIPTION AND ATTACHED DOCS ----------
+    const aboutText = `Oregon Affordable Communities was founded to address the urgent need to preserve naturally occurring affordable housing in Oregon’s mobile home parks. Across the state, residents face the risk of displacement as parks are sold to developers. We step in as a mission-driven nonprofit, acquiring parks and committing to long-term stewardship. Our work centers on resident voices, community partnership, and environmentally conscious improvements. We believe that affordable housing is the foundation of thriving communities, and we are dedicated to ensuring that Oregon’s mobile home parks remain anchors of stability and dignity.`;
+
+    // Our Work detailed data for dynamic tabs (Acquire / Preserve / Improve)
+    const workDetails = {
+        acquire: {
+            title: "Acquiring At-Risk Parks",
+            description: `We work to identify small mobile home parks that are at risk of being sold and repurposed in a way that would displace residents and reduce affordability. Many mobile home parks are at risk due to aging owners, aging infrastructure, debt or a variety of other factors. We identify at-risk parks through public notices, community partners, and outreach to mobile home park owners.`,
+            imageBg: "url('https://media.istockphoto.com/id/1327001746/photo/aerial-view-of-mobile-home-park-in-forest.jpg?s=612x612&w=0&k=20&c=yK1Te1hJ53f5oSIfgDAtx-g8x5qTR4Yg6si_QQvLz2Y=')"
+        },
+        preserve: {
+            title: "Preserving Affordable Housing",
+            description: `Manufactured home parks often represent a critical pocket of affordable housing within communities that are otherwise struggling to maintain or create affordable options. Preserving these communities is essential, not only for the residents who live there, but for the long-term health and stability of the broader community. By maintaining affordability and preventing displacement, we help ensure that these housing options remain available for future generations.`,
+            imageBg: "url('https://media.istockphoto.com/id/1324211848/photo/senior-woman-in-front-of-her-mobile-home.jpg?s=612x612&w=0&k=20&c=pmCEndhMbuMczPyHq2gJq5r7Z-GVfAjN4Y5fSh9LRvg=')"
+        },
+        improve: {
+            title: "Investing in Park Improvements",
+            description: `We believe manufactured home communities should not only be an affordable place to live, but a great place to live. Our investments focus on improving safety, infrastructure, and overall quality of life for residents. We prioritize projects that address critical needs while also enhancing the day-to-day experience of living in the community. Park improvements are not just about infrastructure; they are also about building a sense of community. We support efforts that foster connection, shared spaces, and a stronger sense of belonging among residents. We use a community-engaged approach to guide project prioritization and decision-making, working closely with residents and community partners to ensure improvements reflect local needs and priorities.`,
+            imageBg: "url('https://media.istockphoto.com/id/1159148110/photo/new-community-playground.jpg?s=612x612&w=0&k=20&c=ZEDj3faPMnaR9rRY9e3LsJLCN-hM5iI4vHh7KqN0gns=')"
+        }
+    };
+
+    // Our Parks page content (inside page sample) based on attached doc text (simulated)
+    const parksContent = `
+        <div class="parks-hero">
+            <h2 class="section-title">Our Parks</h2>
+            <p style="font-size:1.2rem; max-width:700px; margin:0 auto;">A growing portfolio of preserved communities across Oregon — each one a testament to resident power and lasting affordability.</p>
+        </div>
+        <div class="park-card">
+            <div class="inline-img-placeholder" style="background-image: url('https://media.istockphoto.com/id/1299622053/photo/modular-homes-in-suburban-neighborhood.jpg?s=612x612&w=0&k=20&c=ntf4d1AZX2Av36O6NRcW1-tKk4sA5twcEE6z0MogBFg=');"></div>
+            <div class="park-title">🌲 Cedar Grove Cooperative</div>
+            <p>Located near Willamette Valley, this 42-pad park was acquired in 2022. Residents now have a long-term affordability guarantee and new water infrastructure planned for 2025.</p>
+        </div>
+        <div class="park-card">
+            <div class="inline-img-placeholder" style="background-image: url('https://media.istockphoto.com/id/1324469452/photo/mobile-home.jpg?s=612x612&w=0&k=20&c=a-HMueBUbNtCW0tKvOenXr6RSr57Z5cYXdR7IQdMlQI=');"></div>
+            <div class="park-title">🏡 Rogue River Homestead</div>
+            <p>A 28-space community preserved in 2023. We invested in new road paving and community gardens, reinforcing resident connection and safety.</p>
+        </div>
+        <div class="park-card">
+            <div class="inline-img-placeholder" style="background-image: url('https://media.istockphoto.com/id/1129255804/photo/mobile-home-park.jpg?s=612x612&w=0&k=20&c=gbuD3boPIocK_LN_aBLd5S9wCYcVgA6H7u6dRBnCQZ8=');"></div>
+            <div class="park-title">🌻 Sunstone Meadows</div>
+            <p>Acquired early 2024, this community of 55 homes now benefits from a resident-led advisory committee and planned infrastructure upgrades for stormwater management.</p>
+        </div>
+        <p style="margin-top: 2rem; background: #F5F1E6; padding: 1rem; border-radius: 30px; text-align:center;">We continue to expand our preservation work — ensuring that generations of Oregon families have a place to call home.</p>
+    `;
+
+    // Helper: Build homepage fully dynamic
+    function buildHomepage() {
+        return `
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-content">
+                    <h2>Preserving Affordable Communities<br> for the People Who Call Them Home</h2>
+                    <p>Oregon Affordable Communities</p>
+                </div>
+            </div>
+            <div class="mission-card">
+                <div class="mission-text">
+                    Oregon Affordable Communities preserves critical affordable housing in Oregon by purchasing mobile home parks, protecting them from displacement and ensuring they are well-maintained and affordable for current and future residents.
+                </div>
+            </div>
+
+            <!-- About Section -->
+            <div id="about-section">
+                <h2 class="section-title">About Us</h2>
+                <div class="about-text">
+                    <p>${aboutText}</p>
+                </div>
+            </div>
+
+            <!-- Our Approach : 3 columns Acquire Preserve Improve -->
+            <h2 class="section-title">Our Approach</h2>
+            <div class="approach-grid">
+                <div class="approach-card"><i class="fas fa-hand-holding-heart"></i><h3>Acquire</h3><p>Identify & acquire at-risk parks before displacement occurs.</p></div>
+                <div class="approach-card"><i class="fas fa-home"></i><h3>Preserve</h3><p>Secure long-term affordability & resident stability.</p></div>
+                <div class="approach-card"><i class="fas fa-seedling"></i><h3>Improve</h3><p>Invest in safety, infrastructure & community spaces.</p></div>
+            </div>
+
+            <!-- OUR WORK Dynamic Advance Section with Tabs -->
+            <div class="work-section" id="our-work-dynamic">
+                <h2 class="section-title" style="margin-bottom:0.5rem;">Our Work</h2>
+                <p class="section-sub">Acquire. Preserve. Improve.</p>
+                <div class="work-tabs">
+                    <button class="tab-btn active" data-work-tab="acquire">Acquire</button>
+                    <button class="tab-btn" data-work-tab="preserve">Preserve</button>
+                    <button class="tab-btn" data-work-tab="improve">Improve</button>
+                </div>
+                <div id="work-tab-container">
+                    <div class="tab-content active-tab" id="tab-acquire">
+                        <div class="work-grid">
+                            <div class="work-detail"><h3>${workDetails.acquire.title}</h3><p>${workDetails.acquire.description}</p></div>
+                            <div class="work-visual" style="background-image: ${workDetails.acquire.imageBg}; background-size: cover;"></div>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-preserve">
+                        <div class="work-grid">
+                            <div class="work-detail"><h3>${workDetails.preserve.title}</h3><p>${workDetails.preserve.description}</p></div>
+                            <div class="work-visual" style="background-image: ${workDetails.preserve.imageBg}; background-size: cover;"></div>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-improve">
+                        <div class="work-grid">
+                            <div class="work-detail"><h3>${workDetails.improve.title}</h3><p>${workDetails.improve.description}</p></div>
+                            <div class="work-visual" style="background-image: ${workDetails.improve.imageBg}; background-size: cover;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="cta-section">
+                <h3>Support thriving communities across Oregon</h3>
+                <p>Your donation helps preserve affordable mobile home parks and prevents displacement.</p>
+                <a href="#" class="btn-donate">Donate Today →</a>
+            </div>
+        `;
+    }
+
+    function renderHomePage() {
+        const mainEl = document.getElementById('main-content');
+        if (mainEl) {
+            mainEl.innerHTML = buildHomepage();
+            attachWorkTabEventListeners();
+        }
+    }
+
+    function renderParksPage() {
+        const mainEl = document.getElementById('main-content');
+        if (mainEl) {
+            mainEl.innerHTML = `
+                <div style="margin: 1rem 0 0.5rem;">
+                    <a href="#" id="back-home-link" style="display: inline-flex; align-items: center; gap: 0.4rem; text-decoration: none; color: var(--green-deep); font-weight: 500;"><i class="fas fa-arrow-left"></i> Back to Home</a>
+                </div>
+                ${parksContent}
+            `;
+            const backLink = document.getElementById('back-home-link');
+            if (backLink) {
+                backLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    renderHomePage();
+                    setActiveNavHighlight('home');
+                });
+            }
+            // ensure any navigation clicks from inner parks page? not needed but add consistency
+        }
+    }
+
+    // simple dynamic about page if needed optionally – but about is included on homepage, we also can make separate but requirement: inside page = "Our Parks"
+    // We also ensure that navigation "About" scrolls to about + stays homepage. Instead of separate page we keep about integrated into homepage.
+    // For board, strategic plan we keep dummy/placeholder but just to maintain calm design redirect to homepage scroll? Provide user friendly.
+    function initRouting() {
+        // default home
+        renderHomePage();
+        // attach global nav listeners
+        const homeLink = document.querySelector('.nav-home');
+        const aboutLink = document.querySelector('.nav-about');
+        const parksLink = document.querySelector('.nav-parks');
+        const donateBtns = document.querySelectorAll('.donate-btn');
+
+        if (homeLink) {
+            homeLink.addEventListener('click', (e) => {
+                e.preventDefault();
+                renderHomePage();
+                setActiveNavHighlight('home');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+        if (aboutLink) {
+            aboutLink.addEventListener('click', (e) => {
+                e.preventDefault();
+                renderHomePage();
+                setActiveNavHighlight('about');
+                setTimeout(() => {
+                    const aboutSection = document.getElementById('about-section');
+                    if (aboutSection) aboutSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 100);
+            });
+        }
+        if (parksLink) {
+            parksLink.addEventListener('click', (e) => {
+                e.preventDefault();
+                renderParksPage();
+                setActiveNavHighlight('parks');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+        donateBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                alert("💚 Thank you for supporting Oregon Affordable Communities! Donation system coming soon.");
+            });
+        });
+        // dummy for other nav (Board, Strategic Plan, Contact) calm alert
+        const otherNavs = document.querySelectorAll('.nav-links a:not(.nav-home):not(.nav-about):not(.nav-parks):not(.donate-btn)');
+        otherNavs.forEach(link => {
+            if(link.innerText !== 'Donate' && link.innerText !== 'Home' && link.innerText !== 'About' && link.innerText !== 'Our Parks'){
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    alert(`🚧 "${link.innerText}" section coming soon. We appreciate your patience.`);
+                });
+            }
+        });
+    }
+
+    function attachWorkTabEventListeners() {
+        const tabs = document.querySelectorAll('.tab-btn');
+        const contents = {
+            acquire: document.getElementById('tab-acquire'),
+            preserve: document.getElementById('tab-preserve'),
+            improve: document.getElementById('tab-improve')
+        };
+        if (!tabs.length) return;
+        tabs.forEach(btn => {
+            btn.removeEventListener('click', handleTabClick);
+            btn.addEventListener('click', handleTabClick);
+        });
+        function handleTabClick(e) {
+            const tabKey = e.currentTarget.getAttribute('data-work-tab');
+            if (!tabKey) return;
+            tabs.forEach(btn => btn.classList.remove('active'));
+            e.currentTarget.classList.add('active');
+            Object.keys(contents).forEach(key => {
+                if (contents[key]) contents[key].classList.remove('active-tab');
+            });
+            if (contents[tabKey]) contents[tabKey].classList.add('active-tab');
+        }
+    }
+
+    function setActiveNavHighlight(active) {
+        // just visual feedback: remove any extra style but we can keep simple
+        const allLinks = document.querySelectorAll('.nav-links a');
+        allLinks.forEach(link => link.style.fontWeight = '500');
+        if (active === 'home') document.querySelector('.nav-home')?.setAttribute('style', 'font-weight:700; color:#2F5D3A');
+        else if (active === 'about') document.querySelector('.nav-about')?.setAttribute('style', 'font-weight:700; color:#2F5D3A');
+        else if (active === 'parks') document.querySelector('.nav-parks')?.setAttribute('style', 'font-weight:700; color:#2F5D3A');
+    }
+
+    // initial render, attach routing
+    window.addEventListener('DOMContentLoaded', () => {
+        initRouting();
+    });
+</script>
+</body>
+</html>

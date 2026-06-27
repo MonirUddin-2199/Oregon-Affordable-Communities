@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/media-query.css" />
+    <link rel="stylesheet" href="./css/animate.css" />
+    <link rel="stylesheet" href="./css/our-park.css" />
+
+
+
+</head>
+
+<body>
+    <header class="main--header">
+
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="logo" id="logoLink">
+                    <img class="logo__img" src="./img/afford_comm_logos1.svg" alt="">
+                </div>
+
+                <div class="nav-right" id="navRight">
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item"><a class="nav-link" data-nav="home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" data-nav="home">About</a></li>
+                        <li class="nav-item"><a class="nav-link" data-nav="features">Board</a></li>
+                        <li class="nav-item"><a class="nav-link" data-nav="contact">Strategic Plan</a></li>
+                        <li class="nav-item"><a class="nav-link" data-nav="contact">Our Parks</a></li>
+                    </ul>
+
+
+                    <div class="join--button--nav">
+                        <button class="cta-button" id="ctaNavBtn">Donate</button>
+                        <button class="cta-button" id="ctaNavBtn">Contact</button>
+                    </div>
+                </div>
+
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+
+        <section class="section--hero" id="Home">
+            <div class="overlay"></div>
+            <div class="hero container">
+                <div class="hero-text-box">
+                    <h1 class="hero--heading">
+                        Our Parks
+                    </h1>
+                    <p class="hero-description">
+                        Oregon Affordable Communities preserves critical affordable housing in Oregon by purchasing
+                        mobile home parks, protecting them from displacement and ensuring they are well-maintained and
+                        affordable for current and future residents.
+                    </p>
+
+                    <div class="cta-btn-hero">
+                        <a href="#" class="btn-donate" id="donateBtn">
+                            Donate Today
+                            <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="#ffffff" stroke-width="2.2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-bg-shape spacer">
+
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none" style="transform: rotate(180deg);">
+                    <path d="M0,80 C360,0 1080,160 1440,60 L1440,0 L0,0 Z" fill="#f7f9f6"></path>
+                </svg>
+
+            </div>
+        </section>
+
+    </header>
+
+    <main>
+        <!-- 
+        <section class="parks-hero">
+            <div class="our-overlay"></div>
+            <div class="hero-content">
+                <h1>John Day Mobile Home Park</h1>
+                <p>Astoria, Oregon • Acquired May 2026</p>
+            </div>
+        </section> 
+        -->
+
+        <!-- Our parks -->
+        <section class="our-park-section" id="our-park">
+            <div class="container out-park">
+
+                <div class="container">
+                    <div class="tag" id="tg"><span class="tag-dot"></span>Our Park
+                    </div>
+                    <!-- <h1 class="park-title"></h1> -->
+
+                    <h1 class="park-title">
+                        John Day Mobile Home Park
+                    </h1>
+                </div>
+
+                <div class="container park-main grid grid--center-v">
+                    <div class="park-detail">
+                        <p class="step-description" id="text">
+                            Our first mobile home park acquisition was the John Day Mobile Home Park, located in
+                            Astoria, Oregon. We closed took ownership of the park in May 2026. <br> <br>
+                            The park includes 23 manufactured home spaces and two existing site-built homes, which will
+                            be replaced as part of planned improvements. It is home to more than 40 residents, many of
+                            whom have lived in the community for a decade or longer and relay on the park to provide
+                            stable, affordable housing. <br> <br>
+                            A range of improvements are planned to enhance safety and quality of life, including repairs
+                            to roads, upgrades to fencing, and the rebuilding of a community room. In addition, we are
+                            seeking funding to bring new homes into currently vacant spaces, creating opportunities for
+                            homeownership and increasing access to affordable housing. <br> <br>
+                            To support community-building and resident engagement, Oregon Affordable Communities will
+                            partner with Clatsop Community Action to contract a community outreach worker. This role
+                            will focus on building relationships with residents, strengthening community connections,
+                            and helping develop a shared vision for the future of the park.
+
+                        </p>
+                    </div>
+
+                    <div class="step-img-box">
+                        <img class="step-img" src="./img/hero_2.png" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- INTRO -->
+
+
+        <section class="parks-intro container">
+            <p>
+                Our first mobile home park acquisition was the <strong>John Day Mobile Home Park</strong>, located in
+                Astoria, Oregon.
+                The park includes 23 manufactured home spaces and two existing homes, supporting a long-standing
+                community of residents.
+            </p>
+        </section>
+
+        <!-- STATS -->
+        <section class="stats container">
+            <div class="stat-box">
+                <h2 class="count" data-target="23">0</h2>
+                <p>Home Spaces</p>
+            </div>
+            <div class="stat-box">
+                <h2 class="count" data-target="40">0</h2>
+                <p>Residents</p>
+            </div>
+            <div class="stat-box">
+                <h2 class="count" data-target="10">0</h2>
+                <p>Years Community</p>
+            </div>
+        </section>
+
+        <!-- DETAILS GRID -->
+        <section class="details container">
+            <div class="card">
+                <h3>Community Impact</h3>
+                <p>
+                    Many residents have lived here for over a decade, relying on the park
+                    for stable, affordable housing.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Future Development</h3>
+                <p>
+                    New homes will be introduced into vacant spaces to expand ownership
+                    opportunities and increase housing access.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Partnership</h3>
+                <p>
+                    Partnering with Clatsop Community Action to build stronger
+                    resident engagement and community vision.
+                </p>
+            </div>
+        </section>
+
+        <!-- IMPROVEMENTS TIMELINE -->
+        <!-- <section class="timeline container">
+            <h2>Planned Improvements</h2>
+
+            <div class="timeline-item">
+                <span></span>
+                <p>Road repairs and infrastructure upgrades</p>
+            </div>
+
+            <div class="timeline-item">
+                <span></span>
+                <p>Fencing improvements for safety</p>
+            </div>
+
+            <div class="timeline-item">
+                <span></span>
+                <p>Rebuilding community room</p>
+            </div>
+
+            <div class="timeline-item">
+                <span></span>
+                <p>Adding new homes to vacant lots</p>
+            </div>
+        </section> -->
+
+
+        <section class="cta-section" id="dynamicCTASection">
+            <div class="cta-content container">
+                <h3>
+                    <!-- star SVG -->
+                    <svg class="inline-svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                            fill="#FFDF85" stroke="#FFB347" stroke-width="1.2" />
+                    </svg>
+                    Support thriving communities across Oregon
+                    <svg class="inline-svg" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                            fill="#FFDF85" stroke="#FFB347" stroke-width="1.2" />
+                    </svg>
+                </h3>
+
+                <p>
+                    <!-- tree / nature svg -->
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L14.5 8H20L15.5 12L17.5 18L12 14.5L6.5 18L8.5 12L4 8H9.5L12 2Z" fill="#B5E48C"
+                            stroke="#6A994E" stroke-width="1.2" />
+                        <rect x="11" y="18" width="2" height="4" fill="#9C6644" />
+                    </svg>
+                    Your donation helps preserve affordable mobile home parks and prevents
+                    displacement for families who call them home. Together, we root communities in dignity.
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 12L5 10L7 12L9 10L11 12L13 10L15 12L17 10L19 12L21 10" stroke="#FFD966"
+                            stroke-width="1.6" stroke-linecap="round" fill="none" />
+                        <path d="M12 5L14 9H18L15 12L16.5 16L12 13.5L7.5 16L9 12L6 9H10L12 5Z" fill="#FFD966"
+                            fill-opacity="0.6" stroke="#F4A261" stroke-width="0.8" />
+                    </svg>
+                </p>
+
+                <a href="#" class="btn-donate" id="donateBtn">
+                    Donate Today
+                    <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="#ffffff" stroke-width="2.2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+
+                <!-- donor stats with svg icons -->
+                <div class="donor-energy" id="donorStats">
+                    <div class="stat-item">
+                        <svg class="stat-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 12C14.21 12 16 10.21 16 8C16 5.79 14.21 4 12 4C9.79 4 8 5.79 8 8C8 10.21 9.79 12 12 12ZM12 14C9.33 14 4 15.34 4 18V20H20V18C20 15.34 14.67 14 12 14Z"
+                                fill="#24563c" fill-opacity="0.9" />
+                            <circle cx="12" cy="8" r="3.5" fill="#24563c" stroke="#6aab82" stroke-width="0.8" />
+                        </svg>
+                        <span id="donorCount">2,847</span> neighbors already contributed
+                    </div>
+                    <div class="stat-item">
+                        <svg class="stat-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 9L12 3L21 9L12 15L3 9Z" stroke="#24563c" stroke-width="1.6" fill="#C9E4A7"
+                                fill-opacity="0.7" />
+                            <path d="M5 10.5V17L12 21L19 17V10.5" stroke="#24563c" stroke-width="1.5" fill="none" />
+                            <rect x="9" y="12" width="6" height="5" fill="#D4A373" fill-opacity="0.8" rx="1" />
+                        </svg>
+                        <span id="homesImpact">124</span> homes protected
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-curve">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,80 C360,0 1080,160 1440,60 L1440,0 L0,0 Z" fill="#f7f9f6">
+                </path>
+            </svg>
+        </div>
+
+        <div class="container grid grid--footer">
+            <div class="logo-col">
+                <a href="#Home" class="footer--logo">
+                    <img class="main--footer--logo" src="./img/logo_1.jpeg" alt="">
+                </a>
+
+                <ul class="social-links">
+                    <li>
+                        <a class="footer-link" href="#">
+                            <ion-icon class="social-icon" name="logo-instagram"></ion-icon>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon social-icon" viewBox="0 0 512 512">
+                                <path
+                                    d="M349.33 69.33a93.62 93.62 0 0193.34 93.34v186.66a93.62 93.62 0 01-93.34 93.34H162.67a93.62 93.62 0 01-93.34-93.34V162.67a93.62 93.62 0 0193.34-93.34h186.66m0-37.33H162.67C90.8 32 32 90.8 32 162.67v186.66C32 421.2 90.8 480 162.67 480h186.66C421.2 480 480 421.2 480 349.33V162.67C480 90.8 421.2 32 349.33 32z" />
+                                <path
+                                    d="M377.33 162.67a28 28 0 1128-28 27.94 27.94 0 01-28 28zM256 181.33A74.67 74.67 0 11181.33 256 74.75 74.75 0 01256 181.33m0-37.33a112 112 0 10112 112 112 112 0 00-112-112z" />
+                            </svg>
+
+
+                        </a>
+                    </li>
+                    <li>
+                        <a class="footer-link" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon social-icon " viewBox="0 0 512 512">
+                                <path
+                                    d="M480 257.35c0-123.7-100.3-224-224-224s-224 100.3-224 224c0 111.8 81.9 204.47 189 221.29V322.12h-56.89v-64.77H221V208c0-56.13 33.45-87.16 84.61-87.16 24.51 0 50.15 4.38 50.15 4.38v55.13H327.5c-27.81 0-36.51 17.26-36.51 35v42h62.12l-9.92 64.77H291v156.54c107.1-16.81 189-109.48 189-221.31z"
+                                    fill-rule="evenodd" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="footer-link" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon social-icon" viewBox="0 0 512 512">
+                                <path
+                                    d="M313.8 303.9L469 32H365L209.4 303.8a1.35 1.35 0 000 1.7l98.9 173.8c.4.7.8.7 1.6.7H413l-99.3-174.7a1.74 1.74 0 01.1-1.4zM221.9 216.2L163 113a2 2 0 00-2-1H65l58.9 104.4a1.13 1.13 0 01.1.8L43 352h96.8a1.54 1.54 0 001.6-.9l80.5-133.7a2.44 2.44 0 000-1.2z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="footer-link" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon social-icon" viewBox="0 0 512 512">
+                                <path
+                                    d="M444.17 32H70.28C49.85 32 32 46.7 32 66.89v374.72C32 461.91 49.85 480 70.28 480h373.78c20.54 0 35.94-18.21 35.94-38.39V66.89C480.12 46.7 464.6 32 444.17 32zm-273.3 373.43h-64.18V205.88h64.18zM141 175.54h-.46c-20.54 0-33.84-15.29-33.84-34.43 0-19.49 13.65-34.42 34.65-34.42s33.85 14.82 34.31 34.42c-.01 19.14-13.31 34.43-34.66 34.43zm264.43 229.89h-64.18V296.32c0-26.14-9.34-44-32.56-44-17.74 0-28.24 12-32.91 23.69-1.75 4.2-2.22 9.92-2.22 15.76v113.66h-64.18V205.88h64.18v27.77c9.34-13.3 23.93-32.44 57.88-32.44 42.13 0 74 27.77 74 87.64z" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+
+                <p class="copyright">
+                    Copyright &copy; <span class="year">2026</span> by Monir, Inc. All rights reserved.
+                </p>
+            </div>
+            <div class="address-col">
+                <p class="footer-heading">Contact Us</p>
+                <address class="contacts">
+                    <p class="address">Joy Tower, Bankcolony, 2nd floor, Dhaka</p>
+                    <p>
+                        <a class="footer-link" href="tel:415-210-3662">415-210-3662</a>
+                        <a class="footer-link" href="mailto:hello@gmail.com">hello@ownfood.com</a>
+                    </p>
+                </address>
+            </div>
+
+            <div class="nav-col">
+                <p class="footer-heading">Create Account</p>
+                <ul class="footer-nav">
+                    <li><a class="footer-link" href="#">Sign in</a></li>
+                    <li><a class="footer-link" href="#">iOS app</a></li>
+                    <li><a class="footer-link" href="#">Android app</a></li>
+                </ul>
+            </div>
+            <div class="nav-col">
+                <p class="footer-heading">Company</p>
+                <ul class="footer-nav">
+                    <li><a class="footer-link" href="#">Oregon Affordable Communities</a></li>
+                    <li><a class="footer-link" href="#">For Nonprofit</a></li>
+                    <li><a class="footer-link" href="#">Partners</a></li>
+                    <li><a class="footer-link" href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="nav-col">
+                <p class="footer-heading">Resources</p>
+                <ul class="footer-nav">
+                    <li><a class="footer-link" href="#">Recipe directory</a></li>
+                    <li><a class="footer-link" href="#">Help Center</a></li>
+                    <li><a class="footer-link" href="#">Privacy & terms</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+
+    <script>
+        // NAV shadow on scroll
+        window.addEventListener('scroll', () =>
+            document.getElementById('nav').classList.toggle('scrolled', scrollY > 20))
+
+        // Reveal observer
+        const io = new IntersectionObserver(e => {
+            e.forEach(x => { if (x.isIntersecting) { x.target.classList.add('v'); io.unobserve(x.target) } })
+        }, { threshold: .12 })
+            ;['tg', 'hl', 'iq', 'bp', 'pils', 'cta', 'rc'].forEach(id => {
+                const el = document.getElementById(id); if (el) io.observe(el)
+            })
+
+        // Count-up
+        function easeOut(t) { return 1 - Math.pow(1 - t, 3) }
+        function runCount(el) {
+            const target = +el.dataset.target, dur = 1800, s = performance.now()
+            const step = now => {
+                const p = Math.min((now - s) / dur, 1)
+                el.textContent = Math.round(easeOut(p) * target).toLocaleString()
+                if (p < 1) requestAnimationFrame(step)
+            }
+            requestAnimationFrame(step)
+        }
+        const cio = new IntersectionObserver(e => {
+            e.forEach(x => { if (x.isIntersecting) { runCount(x.target); cio.unobserve(x.target) } })
+        }, { threshold: .4 })
+        document.querySelectorAll('.cnt,.bh-num').forEach(el => cio.observe(el))
+
+        // Thumbnail switcher
+        const thumbs = document.querySelectorAll('.thumb')
+        const mainImg = document.getElementById('mainImg')
+        const capH = document.getElementById('capH')
+        const capP = document.getElementById('capP')
+        const pf = document.getElementById('pf')
+        const locChip = document.querySelector('.location-chip')
+        let cur = 0, timer
+
+        function pick(i) {
+            thumbs.forEach(t => t.classList.remove('active'))
+            thumbs[i].classList.add('active')
+            const d = thumbs[i].dataset
+            mainImg.style.opacity = '0'
+            setTimeout(() => {
+                mainImg.src = d.src
+                capH.textContent = d.title
+                capP.textContent = d.desc
+                // update location chip text (keep icon)
+                locChip.childNodes[1].textContent = ' ' + d.loc
+                mainImg.style.opacity = '1'
+            }, 340)
+            const w = 100 / thumbs.length
+            pf.style.width = w + '%'
+            pf.style.left = (w * i) + '%'
+            cur = i
+        }
+
+        mainImg.style.transition = 'opacity .34s ease'
+        thumbs.forEach((th, i) => th.addEventListener('click', () => { clearInterval(timer); pick(i); startTimer() }))
+
+        function startTimer() { timer = setInterval(() => pick((cur + 1) % thumbs.length), 5000) }
+        pick(0); startTimer()
+    </script>
+
+    <!-- Very minimal vanilla JS for tab switching (no external dependencies, clean) -->
+    <script>
+            (function () {
+                // Get all tab buttons and content panels
+                const tabBtns = document.querySelectorAll('.tab-btn');
+                const tabContents = {
+                    acquire: document.getElementById('tab-acquire'),
+                    preserve: document.getElementById('tab-preserve'),
+                    improve: document.getElementById('tab-improve')
+                };
+
+                function switchTab(tabId) {
+                    // Deactivate all content panels
+                    Object.values(tabContents).forEach(content => {
+                        if (content) content.classList.remove('active-tab');
+                    });
+                    // Activate selected panel
+                    if (tabContents[tabId]) {
+                        tabContents[tabId].classList.add('active-tab');
+                    }
+                    // Update button active styles
+                    tabBtns.forEach(btn => {
+                        btn.classList.remove('active');
+                        if (btn.getAttribute('data-tab') === tabId) {
+                            btn.classList.add('active');
+                        }
+                    });
+                }
+
+                // Attach click event to each tab button
+                tabBtns.forEach(btn => {
+                    btn.addEventListener('click', function (e) {
+                        const tabId = this.getAttribute('data-tab');
+                        if (tabId && tabContents[tabId]) {
+                            switchTab(tabId);
+                        }
+                    });
+                });
+            })();
+    </script>
+
+    <script>
+
+
+        // COUNT UP ANIMATION
+        const counters = document.querySelectorAll('.count');
+
+        counters.forEach(counter => {
+            counter.innerText = '0';
+
+            const update = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+
+                const increment = target / 100;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(update, 20);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+
+            update();
+        });
+    </script>
+</body>
+
+</html>

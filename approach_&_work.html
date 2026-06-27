@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Oregon Affordable Communities | Our Approach & Work</title>
+    <!-- Google Fonts for clean, calm typography -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FEFCF5;
+            color: #2C3E2F;
+            line-height: 1.5;
+        }
+
+        /* earth tones & greens */
+        :root {
+            --green-deep: #2F5D3A;
+            --green-soft: #4A7C5C;
+            --beige-light: #F5F1E6;
+            --stone: #DCD5C6;
+            --white: #FFFFFF;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        /* section titles */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--green-deep);
+            letter-spacing: -0.3px;
+        }
+
+        .section-sub {
+            color: #5C6E4A;
+            margin-bottom: 2.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* 3 columns approach */
+        .approach-grid {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 2rem 0 3rem 0;
+        }
+
+        .approach-card {
+            background: var(--white);
+            flex: 1;
+            min-width: 220px;
+            padding: 2rem 1.5rem;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+            border: 1px solid #E8E2D4;
+            transition: all 0.2s ease;
+        }
+
+        .approach-card i {
+            font-size: 2.5rem;
+            color: var(--green-soft);
+            margin-bottom: 1rem;
+        }
+
+        .approach-card h3 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--green-deep);
+        }
+
+        .approach-card p {
+            color: #4A5C44;
+            font-size: 0.95rem;
+        }
+
+        /* OUR WORK section - clean & dynamic */
+        .work-section {
+            background: var(--beige-light);
+            border-radius: 48px;
+            padding: 3rem 2rem;
+            margin: 2rem 0;
+        }
+
+        .work-tabs {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+            border-bottom: 2px solid var(--stone);
+            padding-bottom: 0.75rem;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            padding: 0.6rem 1.6rem;
+            cursor: pointer;
+            border-radius: 40px;
+            color: #4A5C44;
+            transition: all 0.2s;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .tab-btn.active {
+            background: var(--green-deep);
+            color: white;
+            box-shadow: 0 4px 10px rgba(47, 93, 58, 0.2);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeInUp 0.35s ease;
+        }
+
+        .tab-content.active-tab {
+            display: block;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .work-grid {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .work-detail {
+            flex: 1.2;
+        }
+
+        .work-detail h3 {
+            font-size: 1.8rem;
+            color: var(--green-deep);
+            margin-bottom: 1rem;
+        }
+
+        .work-detail p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            color: #2C3E2F;
+        }
+
+        .work-visual {
+            flex: 0.9;
+            background: #E6DDD0;
+            border-radius: 32px;
+            overflow: hidden;
+            min-height: 220px;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+        }
+
+        @media (max-width: 780px) {
+            .container {
+                padding: 2rem 1.5rem;
+            }
+
+            .approach-grid {
+                flex-direction: column;
+            }
+
+            .work-grid {
+                flex-direction: column;
+            }
+
+            .work-visual {
+                min-height: 180px;
+                width: 100%;
+            }
+
+            .tab-btn {
+                font-size: 1rem;
+                padding: 0.4rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- OUR APPROACH SECTION (3 columns) -->
+        <section>
+            <h2 class="section-title">Our Approach</h2>
+            <div class="approach-grid">
+                <div class="approach-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Acquire</h3>
+                    <p>Identify and acquire at-risk mobile home parks before displacement occurs, working with community
+                        partners and owners.</p>
+                </div>
+                <div class="approach-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Preserve</h3>
+                    <p>Secure long-term affordability and prevent displacement, protecting these critical housing
+                        resources for generations.</p>
+                </div>
+                <div class="approach-card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Improve</h3>
+                    <p>Invest in infrastructure, safety, and shared spaces to create thriving, well-maintained
+                        communities.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR WORK SECTION (dynamic tabs: Acquire / Preserve / Improve) -->
+        <section class="work-section">
+            <h2 class="section-title" style="margin-bottom: 0.25rem;">Our Work</h2>
+            <p class="section-sub">Acquire. Preserve. Improve. — In-depth commitment to each pillar</p>
+
+            <div class="work-tabs">
+                <button class="tab-btn active" data-tab="acquire">Acquire</button>
+                <button class="tab-btn" data-tab="preserve">Preserve</button>
+                <button class="tab-btn" data-tab="improve">Improve</button>
+            </div>
+
+            <!-- Tab: Acquire -->
+            <div id="tab-acquire" class="tab-content active-tab">
+                <div class="work-grid">
+                    <div class="work-detail">
+                        <h3>Acquiring At-Risk Parks</h3>
+                        <p>We work to identify small mobile home parks that are at risk of being sold and repurposed in
+                            a way that would displace residents and reduce affordability. Many mobile home parks are at
+                            risk due to aging owners, aging infrastructure, debt or a variety of other factors. We
+                            identify at-risk parks through public notices, community partners, and outreach to mobile
+                            home park owners.</p>
+                    </div>
+                    <div class="work-visual"
+                        style="background-image: url('https://media.istockphoto.com/id/1327001746/photo/aerial-view-of-mobile-home-park-in-forest.jpg?s=612x612&w=0&k=20&c=yK1Te1hJ53f5oSIfgDAtx-g8x5qTR4Yg6si_QQvLz2Y=');">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Preserve -->
+            <div id="tab-preserve" class="tab-content">
+                <div class="work-grid">
+                    <div class="work-detail">
+                        <h3>Preserving Affordable Housing</h3>
+                        <p>Manufactured home parks often represent a critical pocket of affordable housing within
+                            communities that are otherwise struggling to maintain or create affordable options.
+                            Preserving these communities is essential, not only for the residents who live there, but
+                            for the long-term health and stability of the broader community. By maintaining
+                            affordability and preventing displacement, we help ensure that these housing options remain
+                            available for future generations.</p>
+                    </div>
+                    <div class="work-visual"
+                        style="background-image: url('https://media.istockphoto.com/id/1324211848/photo/senior-woman-in-front-of-her-mobile-home.jpg?s=612x612&w=0&k=20&c=pmCEndhMbuMczPyHq2gJq5r7Z-GVfAjN4Y5fSh9LRvg=');">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Improve -->
+            <div id="tab-improve" class="tab-content">
+                <div class="work-grid">
+                    <div class="work-detail">
+                        <h3>Investing in Park Improvements</h3>
+                        <p>We believe manufactured home communities should not only be an affordable place to live, but
+                            a great place to live. Our investments focus on improving safety, infrastructure, and
+                            overall quality of life for residents. We prioritize projects that address critical needs
+                            while also enhancing the day-to-day experience of living in the community. Park improvements
+                            are not just about infrastructure; they are also about building a sense of community. We
+                            support efforts that foster connection, shared spaces, and a stronger sense of belonging
+                            among residents. We use a community-engaged approach to guide project prioritization and
+                            decision-making, working closely with residents and community partners to ensure
+                            improvements reflect local needs and priorities.</p>
+                    </div>
+                    <div class="work-visual"
+                        style="background-image: url('https://media.istockphoto.com/id/1159148110/photo/new-community-playground.jpg?s=612x612&w=0&k=20&c=ZEDj3faPMnaR9rRY9e3LsJLCN-hM5iI4vHh7KqN0gns=');">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Very minimal vanilla JS for tab switching (no external dependencies, clean) -->
+    <script>
+        (function () {
+            // Get all tab buttons and content panels
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = {
+                acquire: document.getElementById('tab-acquire'),
+                preserve: document.getElementById('tab-preserve'),
+                improve: document.getElementById('tab-improve')
+            };
+
+            function switchTab(tabId) {
+                // Deactivate all content panels
+                Object.values(tabContents).forEach(content => {
+                    if (content) content.classList.remove('active-tab');
+                });
+                // Activate selected panel
+                if (tabContents[tabId]) {
+                    tabContents[tabId].classList.add('active-tab');
+                }
+                // Update button active styles
+                tabBtns.forEach(btn => {
+                    btn.classList.remove('active');
+                    if (btn.getAttribute('data-tab') === tabId) {
+                        btn.classList.add('active');
+                    }
+                });
+            }
+
+            // Attach click event to each tab button
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    const tabId = this.getAttribute('data-tab');
+                    if (tabId && tabContents[tabId]) {
+                        switchTab(tabId);
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>
